@@ -1,0 +1,1 @@
+ALTER TABLE `workforce_staff` MODIFY COLUMN `role` enum('employee','admin','super_admin') NOT NULL DEFAULT 'employee';
